@@ -1,0 +1,62 @@
+/* ===== DEFAULT: DARK MODE ===== */
+body {
+    background-color: black;
+    color: white;
+    transition: 0.3s ease-in-out;
+}
+
+header, .navbar {
+    background-color: black;
+    color: white;
+}
+
+.menu-item, header a, #name {
+    color: white;
+}
+
+.projectbtn {
+    background-color: white;
+    color: black;
+    box-shadow: 0 0 10px white;
+}
+
+#profilepic {
+    box-shadow: 0 0 20px white;
+}
+
+.get-in-touch {
+    background-color: rgb(63, 58, 58);
+}
+
+
+/* ===== LIGHT MODE (WHEN .light IS ADDED) ===== */
+body.light {
+    background-color: white;
+    color: black;
+}
+
+body.light header,
+body.light .navbar {
+    background-color: white;
+    color: black;
+}
+
+body.light #name,
+body.light header a,
+body.light .menu-item {
+    color: black;
+}
+
+body.light .projectbtn {
+    background-color: black;
+    color: white;
+    box-shadow: 0 0 10px rgb(20, 20, 20);
+}
+
+body.light #profilepic {
+    box-shadow: 0 0 20px black;
+}
+
+body.light .get-in-touch {
+    background-color: rgb(212, 212, 212);
+}

@@ -1,0 +1,85 @@
+.projectdiv{
+    display: flex;
+    margin-top: 100px;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+}
+.projectimg{
+    height: 200px;
+    width: auto;
+    margin-left: 150px;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+.procards{
+    
+    display: flex;
+    margin-top: 50px;
+   position: relative;
+    overflow: hidden;
+
+    border-radius: 15px;
+    
+   width: 80%;
+    height: auto;   
+}
+.procards > * {
+    position: relative;
+    z-index: 2;
+}
+
+
+.cont{
+    display: flex;
+    flex-direction: column;
+    margin-left: 100px;
+}
+#skilllist{
+    margin: 0px;
+    padding-left: 15px;
+}
+@keyframes  fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+#p1 {
+  animation: fadeIn 2s ease forwards;
+  opacity: 0;
+}
+.heading{
+    animation: fadeIn 2s ease forwards;
+    animation-delay: 1s;
+    opacity: 0;
+}
+.projdesc{
+    animation: fadeIn 2s ease forwards;
+    animation-delay: 1.5s;
+    opacity: 0;
+}
+.subhead{
+    animation: fadeIn 2s ease forwards;
+    animation-delay: 1.8s;
+    opacity: 0;
+}
+#skilllist{
+    animation: fadeIn 2s ease forwards;
+    animation-delay: 2s;
+    opacity: 0;
+}
+#p2 {
+  animation: fadeIn 2s ease forwards;
+  animation-delay: 0.5s;
+  opacity: 0;
+}
+
+/* Rotating Border Effect */
+
+/* Rotate Animation */
+@keyframes rotateBorder {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+

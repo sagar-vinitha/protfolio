@@ -1,0 +1,100 @@
+header{
+    background: black;
+    color: white;
+    width: 100%;
+    position: fixed;
+    top: 0;
+}
+
+
+
+
+
+body{
+    background-color: black;
+    color: white;
+    
+}
+.navbar{
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    height: 100%;
+    
+    
+}
+.menu-item:hover{
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 20px;
+}
+#name{
+    font-size: 25px;
+    font-weight: bold;
+}
+.menu-item{
+    text-decoration: none;
+    color: whitesmoke;
+}
+#profilepic{
+    height:300px;
+    width: 300px;
+    border-radius: 50%;
+    margin-left: 100px;
+    margin-top: 150px;
+   
+   box-shadow: 0 0 30px #fdfdfd;
+
+}
+.intro-section{
+    display: flex;
+}
+#intro{
+font-size: 30px;
+font-weight: bold;
+font-family: 'Times New Roman', Times, serif;
+margin-left: 100px;
+margin-top: 150px;
+}
+#subintro{
+    font-size: 20px;
+    margin-left: 100px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#description{
+    width: 75%;
+    margin-left: 100px;
+    font-size: 20px;
+}
+.projectbtn{
+    color: black;
+    background-color: rgb(255, 255, 255);
+   
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    height: 50px;
+    width: 150px;
+    border-radius: 10px;
+    margin-left: 100px;
+    margin-top: 50px;
+    box-shadow: 0 0 10px #fbf8fd;
+   
+
+}
+.projectbtn:hover{
+    background-color: rgb(200, 200, 200);
+    cursor: pointer;
+    border-style: dotted;
+    border: solid #faf8fb;
+}
+.btns{
+    margin-left: 50px;
+    margin-top: 50px;
+    display: flex;
+    
+}
+#toggle{
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}

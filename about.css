@@ -1,0 +1,70 @@
+.about {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    align-items: center;
+    
+   
+     max-width: 900px;
+  margin: 150px 80px 150px 250px;
+  padding: 20px;
+
+  height: 50%;
+  width: 100%;
+ 
+}
+
+/* About section container */
+
+/* Paragraph animation (slightly delayed) */
+#abtme {
+  width: 85%;
+  font-size: 20px;
+  
+margin-left: 50px;
+  opacity: 0;
+  transform: translateX(-40px);
+
+  animation-delay: 0.3s;
+
+  animation: fadeIn 2s ease forwards;
+  animation-delay: 1s;
+}
+#abt{
+  animation: fadeIn 2s ease forwards;
+}
+/* Animation */
+
+#skillshead{
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    margin-top: 50px;
+}
+.skills{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+    
+}
+.skillicon{
+    height: 150px;
+    width: auto;
+    border-radius:25px;
+
+}
+.logo{
+  display: flex;
+    text-align: center;
+  font-weight: bold;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 25px;
+  height: 200px;
+  width: 150px;
+  box-shadow: 0 4px 8px rgb(80, 77, 77);
+}
+@keyframes fadeIn{
+  from{opacity: 0;}
+  to{opacity: 1;}
+}

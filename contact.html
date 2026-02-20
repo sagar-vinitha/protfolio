@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+     <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+     <header>
+        <div class="navbar">
+          <h3 id="name">Sagar Vinitha</h3>
+          <a href="index.html" class="menu-item">Home</a>
+          <a href="about.html" class="menu-item">About</a>
+          <a href="projects.html" class="menu-item">Projects</a>
+          <a href="contact.html" class="menu-item">Contact</a>
+          <i class="fa-solid fa-toggle-on" id="toggle" onclick="toggle()"></i>
+        </div>
+    </header>
+
+    <div class="get-in-touch">
+        <div class="contact">
+        <h1 id="head">Get In Touch</h1>
+
+        <form  action="https://formspree.io/f/xvzbokea" method="POST" id="contactForm">
+            <label for="name">Name</label><br>
+            <input type="text" id="name" name="name" placeholder="Your Name" required><br>
+
+            <label for="email">Email</label><br>
+            <input type="email" id="email" name="email" placeholder="Your Email" required><br>
+
+            <label for="message">Message</label><br>
+            <textarea id="message" name="message" placeholder="Your Message" required></textarea><br>
+
+            <button type="submit" id="submit">Submit</button>
+        </form>
+
+        <p id="status" style="margin-top:10px; color:white;"></p>
+
+        </div>
+    </div>
+    
+
+ <script src="script.js"></script>
+
+</body>
+</html>
