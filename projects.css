@@ -1,85 +1,170 @@
-.projectdiv{
+﻿/* Projects page styles - modernized with glassmorphism, animation, and responsive layout */
+
+/* basic reset (ensures this stylesheet stands alone) */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #121212;
+    color: #fafafa;
+    line-height: 1.6;
+}
+
+/* container holding cards */
+.projectdiv {
+    max-width: 1300px;
+    margin: 120px auto 60px; /* leave room for fixed header */
     display: flex;
-    margin-top: 100px;
-    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1rem;
+    animation: fadeIn 1.0s ease forwards;
+}
+
+/* individual card styling */
+.procards {
+    position: relative;
+    width: 320px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.procards:hover {
+    transform: translateY(-10px) scale(1.04);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.projectimg {
     width: 100%;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.projectimg:hover {
+    transform: scale(1.08);
+    filter: brightness(1.2);
+}
+
+.cont {
+    display: flex;
+    flex-direction: column;
     align-items: center;
 }
-.projectimg{
-    height: 200px;
-    width: auto;
-    margin-left: 150px;
-    justify-content: space-between;
-    margin-top: 50px;
-}
-.procards{
-    
-    display: flex;
-    margin-top: 50px;
-   position: relative;
-    overflow: hidden;
 
-    border-radius: 15px;
-    
-   width: 80%;
-    height: auto;   
-}
-.procards > * {
+.heading {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 0.6rem;
     position: relative;
-    z-index: 2;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 2px solid #6C63FF;
+    animation: typing 1.8s steps(25), cursorBlink .65s infinite;
+    width: 0;
 }
 
-
-.cont{
-    display: flex;
-    flex-direction: column;
-    margin-left: 100px;
-}
-#skilllist{
-    margin: 0px;
-    padding-left: 15px;
-}
-@keyframes  fadeIn {
-  from { opacity: 0; }
-  to   { opacity: 1; }
+.projdesc {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 0.8rem 0 1.2rem;
+    color: #ddd;
 }
 
-#p1 {
-  animation: fadeIn 2s ease forwards;
-  opacity: 0;
-}
-.heading{
-    animation: fadeIn 2s ease forwards;
-    animation-delay: 1s;
-    opacity: 0;
-}
-.projdesc{
-    animation: fadeIn 2s ease forwards;
-    animation-delay: 1.5s;
-    opacity: 0;
-}
-.subhead{
-    animation: fadeIn 2s ease forwards;
-    animation-delay: 1.8s;
-    opacity: 0;
-}
-#skilllist{
-    animation: fadeIn 2s ease forwards;
-    animation-delay: 2s;
-    opacity: 0;
-}
-#p2 {
-  animation: fadeIn 2s ease forwards;
-  animation-delay: 0.5s;
-  opacity: 0;
+.subhead {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #6C63FF;
 }
 
-/* Rotating Border Effect */
-
-/* Rotate Animation */
-@keyframes rotateBorder {
-  0%   { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+#skilllist {
+    text-align: left;
+    list-style: disc outside;
+    padding-left: 1.2rem;
+    margin: 0;
+    color: #ccc;
 }
 
+.project-btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.8rem 1.8rem;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #6C63FF, #a78bfa);
+    color: #fafafa;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
 
+.project-btn:hover {
+    transform: scale(1.07);
+    box-shadow: 0 10px 25px rgba(118,108,255,0.4);
+}
+
+.project-btn::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -80%;
+    width: 60%;
+    height: 100%;
+    background: rgba(255,255,255,0.35);
+    transform: skewX(-20deg);
+    transition: left 0.6s;
+}
+
+.project-btn:hover::after {
+    left: 130%;
+}
+
+/* animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes cursorBlink {
+    0%, 100% { border-color: transparent; }
+    50% { border-color: #6C63FF; }
+}
+
+/* responsive adjustments */
+@media (max-width: 768px) {
+    .procards {
+        width: 90%;
+    }
+    .projectdiv {
+        gap: 1.5rem;
+    }
+}
+
+/* page title */
+.page-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-top: 100px;
+    color: #6C63FF;
+    font-weight: 700;
+    animation: fadeIn 1s ease forwards;
+}

@@ -14,9 +14,7 @@
  
 }
 
-/* About section container */
 
-/* Paragraph animation (slightly delayed) */
 #abtme {
   width: 85%;
   font-size: 20px;
@@ -53,16 +51,19 @@ margin-left: 50px;
     border-radius:25px;
 
 }
+.skillicon:hover{
+  transform:scale(1.1);
+  transition: transform 0.3s ease;
+}
 .logo{
   display: flex;
     text-align: center;
   font-weight: bold;
   flex-direction: column;
   justify-content: center;
-  border-radius: 25px;
   height: 200px;
   width: 150px;
-  box-shadow: 0 4px 8px rgb(80, 77, 77);
+  
 }
 @keyframes fadeIn{
   from{opacity: 0;}
